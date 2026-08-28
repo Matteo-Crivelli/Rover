@@ -1,30 +1,33 @@
-Rover
+# Rover
 
-Mobile rover base + assembled robotic arm. Robotics project (ENFAPI).
-Scope
+Mobile rover base with 4-axis arm. Didactic project (ENFAPI).
+Year 1: mobile base.
+Year 2: robotic arm.
 
-Two-year student project.
+## Design choices
 
-    Year 1: mobile base — chassis, drive, electronics, base code.
+**Rover**
+- Differential drive
+- Steel plate chassis
+- Dual Arduino architecture
+- Motor drivers: BTS7960 / Cytron (TBD)
 
-    Year 2: upper robotic arm (Under construction)....
+**Arm**
+- 4 axes + motorised gripper (5 motors total)
+- All axes: NEMA 17 stepper, planetary gearbox on A1 and A2
+- Drivers: TMC2209
+- Custom gripper, stepper-actuated
+- Reach: 695 mm fully extended
+- Mechanical design done from scratch in Shapr3D
 
-Design choices
+## Status
 
-    Differential drive
+Rover: CAD complete. (17/08/2026)
+Arm: CAD complete (27/08/2026). 
+Not built 
 
-    Steel plate chassis
+CAD files in `/cad`.
 
-    Dual Arduino architecture
+## License
 
-    Motor drivers: (TBD)...
-
-CAD
-
-/cad — differential drive. Modeled in Shapr3D (free tier — STL export only, low-res mesh)
-
-Status
-
-    Rover v0.1: completed
-
-    Robo Arm: to be started
+MIT — see `LICENSE`.
