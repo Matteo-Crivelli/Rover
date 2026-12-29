@@ -2,7 +2,9 @@
 
 Mobile rover base with 4-axis arm. Didactic project (ENFAPI).
 
-![Rover v2](v2_completo.png)
+![Rover v2 driving](v2_driving.gif)
+
+Full clip: [`v2_driving.mp4`](v2_driving.mp4)
 
 ## Rover v2
 
@@ -10,9 +12,28 @@ Mobile rover base with 4-axis arm. Didactic project (ENFAPI).
 
 - Each wheel (55 mm) runs on its own printed shaft and 608 bearing
 - Bearing supports are separate parts, with holes for the gear motors
+- Two driven wheels, two free wheels
 - Every part fits a 256 x 256 mm print bed
 
+![CAD of the full rover](v2_completo.png)
+
 ![Base and wheels](v2_base_e_ruote.png)
+
+### Electronics
+
+![Inside the rover](v2_inside.jpg)
+
+- ESP32 development board on a breadboard
+- L298N motor driver
+- Two yellow TT gear motors
+- Step-down converter
+- Battery pack, power switch and DC jack
+
+### Scissor lift
+
+![Lift parts on the rover](v2_lift.jpg)
+
+The main parts are printed. The lift still has to be assembled and motorised.
 
 ### Parts to print
 
@@ -55,8 +76,8 @@ Not printed: four 608 bearings, screws, motors and electronics.
 
 ## Status
 
-- Rover v2 base: built
-- Rover v2 scissor lift: designed in CAD, not built yet
+- Rover v2 base: built and driving
+- Rover v2 scissor lift: main parts printed, not assembled or motorised yet
 - Arm: CAD complete (27/08/2026), not built
 
 ## Known issue
