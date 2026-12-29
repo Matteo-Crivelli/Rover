@@ -40,6 +40,7 @@ Not printed: four 608 bearings, screws, motors and electronics.
 - `Rv_0.2.stl`: full v2 assembly, for viewing
 - `rover_rv78_v2.f3d`: Fusion project
 - `rover_rv78_v2.step`: full v2 assembly, editable in any CAD
+- `next_update/`: revised shafts and wheels, not tested yet
 - `v1/Rv_0.1.stl`: first version of the rover
 
 ## Arm
@@ -58,9 +59,13 @@ Not printed: four 608 bearings, screws, motors and electronics.
 - Rover v2 scissor lift: designed in CAD, not built yet
 - Arm: CAD complete (27/08/2026), not built
 
+## Known issue
+
+The shafts and wheels in the main folder are the ones fitted on the real rover. They work, but if a wheel is pushed fully onto its shaft it touches the bearing support by about 0.5 mm.
+
 ## Next update
 
-The wheel shafts and wheels in this repo are a new revision: 46 mm shafts and an 8.2 mm wheel bore, to leave 1 mm between the wheels and the bearing supports. In the first build they touched. The new parts are checked in CAD only: they still have to be printed and tested on the real rover, so they may change.
+New shafts (46 mm instead of 44.5 mm) and wheels (8.2 mm bore instead of 8.0 mm) leave 1 mm between the wheels and the bearing supports. They are in `next_update/`. They are checked in CAD only and still have to be printed and tested on the real rover.
 
 ## Credits
 
