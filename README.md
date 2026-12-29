@@ -1,6 +1,6 @@
 # Rover
 
-Mobile rover base with 4-axis arm. Didactic project (ENFAPI).
+Mobile rover base, 3D printed and driven by an ESP32. Didactic project (ENFAPI).
 
 ![Rover v2 driving](v2_driving.gif)
 
@@ -33,7 +33,7 @@ Full clip: [`v2_driving.mp4`](v2_driving.mp4)
 
 ![Lift parts on the rover](v2_lift.jpg)
 
-The main parts are printed. The lift still has to be assembled and motorised.
+The main parts are printed. Assembly and motor are planned for version 3.
 
 ### Parts to print
 
@@ -64,21 +64,12 @@ Not printed: four 608 bearings, screws, motors and electronics.
 - `next_update/`: revised shafts and wheels, not tested yet
 - `v1/Rv_0.1.stl`: first version of the rover
 
-## Arm
-
-- 4 axes + motorised gripper (5 motors total)
-- All axes: NEMA 17 stepper, planetary gearbox on A1 and A2
-- Drivers: TMC2209
-- Custom gripper, stepper-actuated
-- Reach: 695 mm fully extended
-- Mechanical design done from scratch in Shapr3D
-- CAD: `v1/Ar_0.1.stl`
-
 ## Status
 
 - Rover v2 base: built and driving
-- Rover v2 scissor lift: main parts printed, not assembled or motorised yet
-- Arm: CAD complete (27/08/2026), not built
+- Rover v2 scissor lift: main parts printed, to be completed in version 3
+- Motion code: a first rough version that works, not published yet
+- Arm: archived for now, not part of this version
 
 ## Known issue
 
@@ -87,6 +78,24 @@ The shafts and wheels in the main folder are the ones fitted on the real rover. 
 ## Next update
 
 New shafts (46 mm instead of 44.5 mm) and wheels (8.2 mm bore instead of 8.0 mm) leave 1 mm between the wheels and the bearing supports. They are in `next_update/`. They are checked in CAD only and still have to be printed and tested on the real rover.
+
+## Planned for version 3
+
+- Scissor lift assembled and motorised
+- Wiring diagram
+- Motion code, cleaned up and published
+
+## Archived: 4-axis arm
+
+CAD complete (27/08/2026), never built. It is on hold and not part of version 2.
+
+- 4 axes + motorised gripper (5 motors total)
+- All axes: NEMA 17 stepper, planetary gearbox on A1 and A2
+- Drivers: TMC2209
+- Custom gripper, stepper-actuated
+- Reach: 695 mm fully extended
+- Mechanical design done from scratch in Shapr3D
+- CAD: `v1/Ar_0.1.stl`
 
 ## Credits
 
