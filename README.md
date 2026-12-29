@@ -99,6 +99,8 @@ CAD complete (27/08/2026), never built. It is on hold and not part of version 2.
 
 ## Credits
 
+Concept and project: Matteo Crivelli.
+
 Bearing supports: modified by Matteo Crivelli from a part by Davide Oliveri.
 
 ## License
